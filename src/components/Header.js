@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 
 const Header = () => {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
@@ -12,13 +13,19 @@ const Header = () => {
   return (
     <header>
       <div className="logo">Learning</div>
-      <nav>
-        <a href="#">Search</a>
-        <a href="#">Offers</a>
-        <a href="#">Help</a>
-        <a href="#">Login</a>
-        <a href="#">Cart</a>
-        <button className="btn" onClick={toggle}>
+      <nav className="navbar-container">
+        <ul className="navbar">
+          <li>
+            <Link to="/">Home</Link>
+          </li>
+          <li>
+            <Link to="/about">About Us</Link>
+          </li>
+          <li>
+            <Link to="/contact">Contact Us</Link>
+          </li>
+        </ul>
+        <button className="btn-login" onClick={toggle}>
           {btnName}
         </button>
       </nav>

@@ -2,8 +2,9 @@ import React, { useEffect, useState } from 'react';
 import Search from './Search';
 import RestaurantCard from './RestaurantCard';
 import { Heading } from '../utils/mockData';
-import { CDN_URL } from '../utils/constants';
+import { CDN_URL, MENU_URL } from '../utils/constants';
 import ShimmerCard from './ShimmerCard';
+import { Link } from 'react-router-dom';
 
 const Body = () => {
   const [listOfRestaurants, setListOfRestaurants] = useState([]);
@@ -97,7 +98,9 @@ const Body = () => {
             <ShimmerCard></ShimmerCard>
           ) : (
             listOfRestaurants.map((obj) => (
-              <RestaurantCard key={obj.id} resInfo={obj} />
+              <Link to={`/restaurant/${obj.id}`} key={obj.id}>
+                <RestaurantCard resInfo={obj} />
+              </Link>
             ))
           )}
         </div>

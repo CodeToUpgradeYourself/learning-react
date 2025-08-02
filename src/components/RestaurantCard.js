@@ -1,5 +1,5 @@
 const RestaurantCard = ({ resInfo }) => {
-  const { name, cuisines, avgRating, deliveryTime, imageUrl } = resInfo;
+  const { id, name, cuisines, avgRating, deliveryTime, imageUrl } = resInfo;
   return (
     <div className="restaurant-card">
       <img src={imageUrl} />

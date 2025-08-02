@@ -3,11 +3,46 @@
   margin: 0;
   padding: 0;
 }
+
 body {
-  font-family: 'Segoe UI', sans-serif;
-  background: #f8f8f8;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #f8f9fa, #e3f2fd);
   color: #333;
 }
+
+.about-section {
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.about-container {
+  max-width: 800px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #0d47a1;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.content p {
+  line-height: 1.8;
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
 header {
   background: #fff;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
@@ -24,12 +59,53 @@ header {
   font-weight: bold;
   color: #fc8019;
 }
-nav a {
-  margin-left: 20px;
-  text-decoration: none;
-  color: #333;
-  font-weight: 500;
+
+/* Parent container for nav */
+.navbar-container {
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
+
+/* Nav links */
+.navbar {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  margin-right: 20px;
+}
+
+.navbar li a {
+  color: black;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar li a:hover {
+  color: orange;
+}
+
+/* Login/Logout Button */
+.btn-login {
+  background-color: #f57c00;
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #ef6c00;
+}
+
 .container {
   max-width: 1200px;
   margin: auto;
@@ -213,6 +289,61 @@ footer a:hover {
   background: linear-gradient(to right, #f0f0f0 8%, #e0e0e0 18%, #f0f0f0 33%);
   background-size: 1000px 100%;
   animation: shimmer 1.4s infinite linear;
+}
+
+.menu-section {
+  margin-bottom: 40px;
+}
+
+.menu-section h2 {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-top: 1px solid #eee;
+  padding: 20px 0;
+}
+
+.item-info {
+  flex: 1;
+  padding-right: 20px;
+}
+
+.item-info h4 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.price {
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.strikethrough {
+  text-decoration: line-through;
+  color: #888;
+  margin-right: 8px;
+}
+
+.desc {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.badge {
+  margin-left: 6px;
+  font-size: 1rem;
+}
+
+.item-image img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
 }
 
 @keyframes shimmer {
