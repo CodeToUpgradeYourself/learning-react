@@ -346,6 +346,18 @@ footer a:hover {
   border-radius: 8px;
 }
 
+.user-card {
+  border: 1px solid black;
+  padding: 10px;
+}
+
+.round-image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
 @keyframes shimmer {
   0% {
     background-position: -1000px 0;
