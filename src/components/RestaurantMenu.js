@@ -9,7 +9,6 @@ import useOnlineStatus from '../utils/useOnlineStatus';
 const RestaurantMenu = () => {
   const { resId } = useParams();
   const restaurantMenu = useRestaurantMenu(resId);
-  const onlineStatus = useOnlineStatus();
 
   if (restaurantMenu === null) {
     return <ShimmerCard />;
@@ -26,7 +25,6 @@ const RestaurantMenu = () => {
       <div className="menu-section">
         <h2>{name}</h2>
         <div className="item-image">
-          <h1>{onlineStatus ? 'Online' : 'Offline'}</h1>
           <img src={`${CDN_URL}/${cloudinaryImageId}`} alt="Chango 100ml" />
         </div>
         {menuItems.map((menu) => {

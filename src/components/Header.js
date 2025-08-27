@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import useOnlineStatus from '../utils/useOnlineStatus';
 
 const Header = () => {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
@@ -10,11 +11,15 @@ const Header = () => {
     const name = status ? 'Logout' : 'Login';
     setBtnName(name);
   };
+  const onlineStatus = useOnlineStatus();
   return (
     <header>
       <div className="logo">Learning</div>
       <nav className="navbar-container">
         <ul className="navbar">
+          <li>
+            <Link to="#">Online Status:{onlineStatus ? '🟢' : '🔴'}</Link>
+          </li>
           <li>
             <Link to="/">Home</Link>
           </li>

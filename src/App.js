@@ -3,10 +3,17 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 import Body from './components/Body';
 import { createBrowserRouter, Outlet, RouterProvider } from 'react-router-dom';
-import About from './components/About';
 import Contact from './components/Contact';
 import Error from './components/Error';
 import RestaurantMenu from './components/RestaurantMenu';
+import { lazy, Suspense } from 'react';
+
+// Code Splitting
+// Bundling
+// lazy loading
+// Dynamic bundling
+
+const About = lazy(() => import('./components/About'));
 
 const AppLayout = () => {
   return (
@@ -29,7 +36,11 @@ const appRouter = createBrowserRouter([
       },
       {
         path: '/about',
-        element: <About></About>,
+        element: (
+          <Suspense>
+            <About></About>
+          </Suspense>
+        ),
       },
       {
         path: '/contact',
